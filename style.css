@@ -1,0 +1,196 @@
+/* Gaya Dasar */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header dan Navigasi */
+.header {
+    background-color: #0f802b;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgb(78, 11, 11);
+}
+header img {
+    height: 90px;
+    width: auto;
+}
+.logo {
+    font-size: 80px;
+    font-weight: bold;
+    color: #fcfcfc;
+}
+
+.nav-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #050000;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: #4a90e2;
+}
+
+/* Banner */
+.banner {
+    background-color: #184b04c4;
+    color: #fcfcfc;
+    text-align: center;
+    padding: 20px 10px;
+    margin-bottom: 400px;
+    scroll-margin-block: 0px;
+}
+
+.banner h1 {
+    font-size: 60px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 50px;
+}
+/* Pengaturan Dasar dan Font */
+body {
+    background-color: #121212; /* Warna latar belakang gelap */
+    color: #e0e0e0; /* Warna teks utama (putih keabuan) */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 2rem; /* Jarak dari tepi layar */
+}
+
+/* Kontainer Utama untuk Grid */
+.news-grid {
+    display: grid;
+    /* Mulai dengan 1 kolom di mobile */
+    grid-template-columns: 1fr; 
+    gap: 2rem; /* Jarak antar kartu */
+}
+
+/* Desain Kartu Berita */
+.news-card {
+    background-color: #1e1e1e; /* Warna latar kartu, sedikit lebih terang dari body */
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column; /* Mengatur item secara vertikal */
+    border-radius: 8px; /* Sudut kartu yang sedikit melengkung */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-5px); /* Efek mengangkat saat kursor di atas */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* Bayangan untuk efek kedalaman */
+}
+
+/* Judul Kartu */
+.news-card h2 {
+    font-size: 1.25rem;
+    color: #ffffff;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+/* Tanggal */
+.card-date {
+    font-size: 0.875rem;
+    color: #a0a0a0; /* Warna abu-abu untuk tanggal */
+    margin-bottom: 1rem;
+}
+
+/* Deskripsi */
+.card-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    flex-grow: 1; /* Trik agar deskripsi memenuhi ruang dan mendorong panah ke bawah */
+    margin-bottom: 1.5rem;
+}
+
+.card-description strong {
+    color: #ffffff; /* Menebalkan teks 'Jakarta' */
+}
+
+/* Link Panah */
+.card-link {
+    align-self: flex-end; /* Memposisikan panah di kanan bawah */
+    font-size: 1.75rem;
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.card-link:hover {
+    transform: translateX(5px); /* Efek panah bergeser ke kanan */
+}
+
+/* --- Desain Responsif --- */
+
+/* Tampilan Tablet (lebar layar 768px atau lebih) */
+@media (min-width: 768px) {
+    .news-grid {
+        /* Ubah menjadi 2 kolom */
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Tampilan Desktop (lebar layar 1024px atau lebih) */
+@media (min-width: 1024px) {
+    .news-grid {
+        /* Ubah menjadi 4 kolom seperti di gambar */
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+footer {
+    text-align: center;
+    padding: 5px;
+    background-color: #242222;
+    color: #fff;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+footer {
+    position: relative;
+    height: 50px;
+}
+
+.footer-logo {
+    position: absolute;
+    bottom: 0px;
+    right: 330px;
+    width: 400px;
+    height: auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
